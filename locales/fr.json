@@ -1,0 +1,11 @@
+{
+  "menu.lancer": "Lancer la course",
+  "menu.garage": "Garage : véhicules, peinture, améliorations",
+  "menu.tutoriel": "Tutoriel : apprendre en 2 minutes",
+  "menu.reglages": "Réglages et crédits",
+  "menu.accroche": "La marée change le parcours. Décolle sur tes foils.",
+  "menu.pitch": "2 tours contre 3 rivaux, portes dans l'ordre. Marée basse au premier tour, raccourci ouvert au second.",
+  "course.pointDePassage": "POINT DE PASSAGE",
+  "course.classement": "CLASSEMENT",
+  "garage.titre": "GARAGE"
+}
